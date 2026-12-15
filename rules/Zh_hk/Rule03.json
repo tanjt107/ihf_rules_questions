@@ -1,10 +1,10 @@
-﻿{
+{
     "RuleNumber": "3",
     "Name": "球",
     "Questions": [
         {
             "QuestionNumber": "3.1",
-            "Phrase": "手球可有多少種顔色?",
+            "Phrase": "手球可有多少種顏色？",
             "Answers": [
                 {
                     "AnswerNumber": "a",
@@ -26,11 +26,14 @@
                     "Phrase": "無限",
                     "Correct": true
                 }
+            ],
+            "RuleReferences": [
+                "3:1"
             ]
         },
         {
             "QuestionNumber": "3.2",
-            "Phrase": "裁判應選用以下那一個球作為男子比賽用的球？",
+            "Phrase": "裁判必須選用以下哪一個球作為男子比賽用的球？",
             "Answers": [
                 {
                     "AnswerNumber": "a",
@@ -52,11 +55,14 @@
                     "Phrase": "圓周60厘米，重500克",
                     "Correct": false
                 }
+            ],
+            "RuleReferences": [
+                "3:2"
             ]
         },
         {
             "QuestionNumber": "3.3",
-            "Phrase": "裁判應選用以下那一個球作為女子比賽用的球？",
+            "Phrase": "裁判必須選用以下哪一個球作為女子比賽用的球？",
             "Answers": [
                 {
                     "AnswerNumber": "a",
@@ -78,6 +84,9 @@
                     "Phrase": "圓周56厘米，重375克",
                     "Correct": true
                 }
+            ],
+            "RuleReferences": [
+                "3:2"
             ]
         },
         {
@@ -91,7 +100,7 @@
                 },
                 {
                     "AnswerNumber": "b",
-                    "Phrase": "不再使用，除非備用球不能被繼續使用",
+                    "Phrase": "不能再次使用，除非備用球無法繼續使用",
                     "Correct": false
                 },
                 {
@@ -104,6 +113,9 @@
                     "Phrase": "若其中一隊提出要求時",
                     "Correct": false
                 }
+            ],
+            "RuleReferences": [
+                "3:4"
             ]
         }
     ]

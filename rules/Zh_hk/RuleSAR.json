@@ -1,10 +1,10 @@
-﻿{
+{
     "RuleNumber": "SAR",
     "Name": "替補區規則",
     "Questions": [
         {
             "QuestionNumber": "SAR1",
-            "Phrase": "替補席與中線應最少有多遠距離？",
+            "Phrase": "替補席起點與中線應相距多遠？",
             "Answers": [
                 {
                     "AnswerNumber": "a",
@@ -26,6 +26,9 @@
                     "Phrase": "3.5米",
                     "Correct": true
                 }
+            ],
+            "RuleReferences": [
+                "Substitution Area Regulations 1"
             ]
         },
         {
@@ -39,24 +42,29 @@
                 },
                 {
                     "AnswerNumber": "b",
-                    "Phrase": "白隊球隊職員A退場兩分鐘",
+                    "Phrase": "白隊球隊職員A退場2分鐘",
                     "Correct": true
                 },
                 {
                     "AnswerNumber": "c",
-                    "Phrase": "取消白隊球隊職員A比賽資格（裁判出示紅牌）",
+                    "Phrase": "取消白隊球隊職員A資格（裁判出示紅牌）",
                     "Correct": false
                 },
                 {
                     "AnswerNumber": "d",
-                    "Phrase": "取消白隊球隊職員A比賽資格，提交書面報告（裁判出示紅牌及藍牌）",
+                    "Phrase": "取消白隊球隊職員A資格，作出書面報告（裁判出示紅牌及藍牌）",
                     "Correct": false
                 },
                 {
                     "AnswerNumber": "e",
-                    "Phrase": "白隊場內減少一名球員比賽兩分鐘",
+                    "Phrase": "白隊場內減少一名球員2分鐘",
                     "Correct": true
                 }
+            ],
+            "RuleReferences": [
+                "8:7a",
+                "16:3e",
+                "Substitution Area Regulations 5+6"
             ]
         }
     ]
