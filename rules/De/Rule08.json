@@ -1729,7 +1729,7 @@
         {
           "AnswerNumber": "a",
           "Phrase": "Abwurf für Team SCHWARZ nach Anpfiff",
-          "Correct": false
+          "Correct": true
         },
         {
           "AnswerNumber": "b",
@@ -1739,7 +1739,7 @@
         {
           "AnswerNumber": "c",
           "Phrase": "Freiwurf für Team SCHWARZ",
-          "Correct": true
+          "Correct": false
         },
         {
           "AnswerNumber": "d",
